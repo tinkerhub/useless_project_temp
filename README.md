@@ -1,97 +1,74 @@
-<img width="1280" height="640" alt="git (1)" src="https://github.com/user-attachments/assets/8920b256-2ba8-4988-b824-5351134eb4bd" />
-
-
-
-# [Project Name] 🎯
+<img width="1280" alt="readme-banner" src="https://github.com/user-attachments/assets/35332e92-44cb-425b-9dff-27bcf1023c6c">
+Project url : https://github.com/mancity142/useless_project_temp
+# Body tracking and movement Replication 🎯
 
 
 ## Basic Details
-### Team Name: [Name]
+### Team Name: Real2Virtual
 
 
 ### Team Members
-- Team Lead: [Name] - [College]
-- Member 2: [Name] - [College]
-- Member 3: [Name] - [College]
+- Team Lead: Jerry Bernard  - Albertian Institute Of Science and Technology(aisat)
+- Member 2: Alan Verghese Mathew - Albertian Institute Of Science and Technolgy(aisat)
+
 
 ### Project Description
-[2-3 lines about what your project does]
+The project is used to depict body tracking and movement replication.
 
 ### The Problem (that doesn't exist)
-[What ridiculous problem are you solving?]
+Depiction on how body works or the wave flows in it.
 
 ### The Solution (that nobody asked for)
-[How are you solving it? Keep it fun!]
+Shows the angle of flexiblity of the body systems and joints and to replicate it with a skeletal systems.
 
 ## Technical Details
 ### Technologies/Components Used
 For Software:
-- [Languages used]
-- [Frameworks used]
-- [Libraries used]
-- [Tools used]
+- Open cv
+- Unity
+- Python
+- c#
 
 For Hardware:
-- [List main components]
-- [List specifications]
-- [List tools required]
+-
+- Laptop
+- Camera to capture the videos
 
 ### Implementation
-For Software:
+For Software:Installation of unity,vs code(open cv) 
 # Installation
-[commands]
+vs code,unity..
 
 # Run
-[commands]
+python,git
 
 ### Project Documentation
-For Software:
+For Software: Github 
 
 # Screenshots (Add at least 3)
-![Screenshot1](Add screenshot 1 here with proper name)
-*Add caption explaining what this shows*
+![Screenshot_20241026-200246](https://github.com/user-attachments/assets/47cd9205-c1f9-4410-9d9f-32d2a0ce2b13)
+This image shows how opencv tracks records the coordinates of human body.
+![Screenshot_20241026-200312](https://github.com/user-attachments/assets/4a35e73c-a736-4b1d-ae69-686d8bb6eeb9)
+This image show how the skeletal replicates the position and movements of the human body with help of coordinates
 
-![Screenshot2](Add screenshot 2 here with proper name)
-*Add caption explaining what this shows*
+![Screenshot 2024-10-26 203724](https://github.com/user-attachments/assets/a77a1375-260f-4d35-9ba9-bdd7e44d46a3)
+Working in C#
 
-![Screenshot3](Add screenshot 3 here with proper name)
-*Add caption explaining what this shows*
 
-# Diagrams
-![Workflow](Add your workflow/architecture diagram here)
-*Add caption explaining your workflow*
 
-For Hardware:
 
-# Schematic & Circuit
-![Circuit](Add your circuit diagram here)
-*Add caption explaining connections*
-
-![Schematic](Add your schematic diagram here)
-*Add caption explaining the schematic*
-
-# Build Photos
-![Components](Add photo of your components here)
-*List out all components shown*
-
-![Build](Add photos of build process here)
-*Explain the build steps*
-
-![Final](Add photo of final product here)
-*Explain the final build*
 
 ### Project Demo
 # Video
-[Add your demo video link here]
-*Explain what the video demonstrates*
+https://drive.google.com/file/d/1gaaR7-y6OYK5FNeP5EKOPZRf2evJM6IS/view?usp=drive_link
+The video demonstrates how the human body with its marked coordinates with change in position leading to movement of body systems can be reciprocated into skeletal system.
 
-# Additional Demos
-[Add any extra demo materials/links]
+
 
 ## Team Contributions
-- [Name 1]: [Specific contributions]
-- [Name 2]: [Specific contributions]
-- [Name 3]: [Specific contributions]
+- Name 1: Jerry Bernard - Dealt with opencv and coordiante mapping then implementing it with unity to the skeletal system.
+- Name 2: Alan Verghese Mathew-suggested changes in the project making tried out options in unity and  undertook submission process in github.
+- 
 
 ---
 Made with ❤️ at TinkerHub Useless Projects 
